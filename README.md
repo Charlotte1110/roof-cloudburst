@@ -116,7 +116,7 @@ run_experiments.py # produces every figure and results.md
 
 ## Team and my role
 
-IMMC is a team competition, and the original paper was written by our team of [NUMBER] students.
+IMMC is a team competition, and the original paper was written by our team of 4 students. I was the team leader and the modeler, responsible for most parts of model A and model B, as well as the code.
 
 <!-- Describe your part of the competition work, e.g. which models or sections you led. -->
 
